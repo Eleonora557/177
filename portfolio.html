@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style17.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-
+sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <header>
+        <section class="up">
+    <div class="main-nav">
+        <p><a href="index17.html">Главная</a></p>
+        <p><a href="../workpr17/about.html">О Нас</a></p>
+        <p><a href="../workpr17/projects.html">Проекты</a></p>
+        <p><a href="../workpr17/services.html">Услуги</a></p>
+        <p><a href="../workpr17/portfolio.html">Портфолио</a></p>
+        <p><a href="../workpr17/contacts.html">Контакты</a></p>
+        <p><a href="../workpr17/blog.html">Блог</a></p>
+    </div>
+    <div class="nam">
+        <h1>LAMAN</h1>
+    </div>
+    <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+    </div>
+    <script>
+    const burger = document.querySelector('.burger');
+    const navMenu = document.querySelector('.main-nav');
+
+    burger.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+    });
+</script>
+</section>
+        <section>
+         <div class="name">
+          <p></p>
+         </div>
+        </section>
+    </header>
+    <main>
+       <section class="portfolio">
+        <h1 class="portfolio__title">Наши проекты</h1>
+        <p class="portfolio__subtitle">Реализованные работы последних лет</p>
+
+   
+        <div class="slider">
+            <div class="slider__track">
+                <div class="slide" id="slide1">
+                    <div class="slide__image">
+                        <img src="../workpr17/img17/pr1.jpg" alt="Дом с атриумом">
+                    </div>
+                    <div class="slide__content">
+                        <h3>Дом с атриумом</h3>
+                        <p>Частный дом, 450 м², Московская область</p>
+                        <span>Стекло, бетон, сталь. Атриум с оливковым деревом.</span>
+                    </div>
+                </div>
+
+                <div class="slide" id="slide2">
+                    <div class="slide__image">
+                        <img src="../workpr17/img17/pr2.jpg" alt="Бизнес-центр Никольский">
+                    </div>
+                    <div class="slide__content">
+                        <h3>Бизнес-центр «Никольский»</h3>
+                        <p>12 этажей, 8000 м², Санкт-Петербург</p>
+                        <span>Фасады из керамогранита и витражи.</span>
+                    </div>
+                </div>
+
+                <div class="slide" id="slide3">
+                    <div class="slide__image">
+                        <img src="../workpr17/img17/pr3.jpg" alt="Спа-комплекс Термы">
+                    </div>
+                    <div class="slide__content">
+                        <h3>Спа-комплекс «Термы»</h3>
+                        <p>2500 м², Карелия</p>
+                        <span>Древесина, камень, панорамные окна в лес.</span>
+                    </div>
+                </div>
+
+                <div class="slide" id="slide4">
+                    <div class="slide__image">
+                        <img src="../workpr17/img17/pr4.jpg" alt="Музей уличного искусства">
+                    </div>
+                    <div class="slide__content">
+                        <h3>Музей уличного искусства</h3>
+                        <p>1500 м², Санкт-Петербург</p>
+                        <span>Адаптация бывшего завода под выставочное пространство.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider__nav">
+            <a href="#slide1" class="slider__dot"></a>
+            <a href="#slide2" class="slider__dot"></a>
+            <a href="#slide3" class="slider__dot"></a>
+            <a href="#slide4" class="slider__dot"></a>
+        </div>
+
+        <!-- Миниатюры -->
+        <div class="slider__thumbnails">
+            <a href="#slide1" class="thumbnail">
+                <img src="../workpr17/img17/pr1.jpg" alt="Дом с атриумом">
+                <span>Дом с атриумом</span>
+            </a>
+            <a href="#slide2" class="thumbnail">
+                <img src="../workpr17/img17/pr2.jpg" alt="БЦ Никольский">
+                <span>БЦ «Никольский»</span>
+            </a>
+            <a href="#slide3" class="thumbnail">
+                <img src="../workpr17/img17/pr3.jpg" alt="Спа-комплекс Термы">
+                <span>Спа-комплекс</span>
+            </a>
+            <a href="#slide4" class="thumbnail">
+                <img src="../workpr17/img17/pr4.jpg" alt="Музей искусства">
+                <span>Музей искусства</span>
+            </a>
+        </div>
+    </section>
+    </main>
+    <footer>
+        <section class="up">
+         <div class="main-nav">
+                <p><a href="index17.html">Главная</a></p>
+                <p><a href="../workpr17/about.html">О нас</a></p>
+                <p><a href="../workpr17/projects.html">Проекты</a></p>
+         </div>
+         <div class="nam">
+            <h1>LAMAN</h1>
+         </div>
+         <div class="main-nav">
+            <p><a href="../workpr17/services.html">Услуги</a></p>
+            <p><a href="../workpr17/portfolio.html">Портфолио</a></p>
+            <p><a href="../workpr17/contacts.html">Контакты</a></p>
+            <p><a href="../workpr17/blog.html">Блог</a></p>
+         </div>
+        </section>
+        <section>
+         <div class="name">
+          <p></p>
+         </div>
+        </section>
+    </footer>
+</body>
+</html>

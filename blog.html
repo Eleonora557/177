@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style17.css">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-
+sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+   <header>
+        <section class="up">
+    <div class="main-nav">
+        <p><a href="index17.html">Главная</a></p>
+        <p><a href="../workpr17/about.html">О Нас</a></p>
+        <p><a href="../workpr17/projects.html">Проекты</a></p>
+        <p><a href="../workpr17/services.html">Услуги</a></p>
+        <p><a href="../workpr17/portfolio.html">Портфолио</a></p>
+        <p><a href="../workpr17/contacts.html">Контакты</a></p>
+        <p><a href="../workpr17/blog.html">Блог</a></p>
+    </div>
+    <div class="nam">
+        <h1>LAMAN</h1>
+    </div>
+    <div class="burger">
+        <div class="line1"></div>
+        <div class="line2"></div>
+        <div class="line3"></div>
+    </div>
+    <script>
+    const burger = document.querySelector('.burger');
+    const navMenu = document.querySelector('.main-nav');
+
+    burger.addEventListener('click', () => {
+        navMenu.classList.toggle('active');
+    });
+</script>
+</section>
+        <section>
+         <div class="name">
+          <p></p>
+         </div>
+        </section>
+    </header>
+    <main>
+        <section class="blog">
+        <h1 class="blog__title">Блог</h1>
+        <p class="blog__subtitle">Новости, статьи, интервью</p>
+
+        <div class="blog__container">
+            <div class="blog__list">
+                <div class="blog__post" id="post1">
+                    <a href="#article1" class="blog__post-link">
+                        <h3>Как мы проектировали дом на склоне</h3>
+                        <div class="blog__post-meta">
+                            <span class="blog__post-date">15 октября 2024</span>
+                            <span class="blog__post-read">Читать</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="blog__post" id="post2">
+                    <a href="#article2" class="blog__post-link">
+                        <h3>Тренды коммерческой архитектуры 2025</h3>
+                        <div class="blog__post-meta">
+                            <span class="blog__post-date">2 сентября 2024</span>
+                            <span class="blog__post-read">Читать</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="blog__post" id="post3">
+                    <a href="#article3" class="blog__post-link">
+                        <h3>Почему мы работаем с местными материалами</h3>
+                        <div class="blog__post-meta">
+                            <span class="blog__post-date">10 июля 2024</span>
+                            <span class="blog__post-read">Читать</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="blog__post" id="post4">
+                    <a href="#article4" class="blog__post-link">
+                        <h3>Интервью с Артёмом Вороновым: 10 лет бюро</h3>
+                        <div class="blog__post-meta">
+                            <span class="blog__post-date">5 марта 2024</span>
+                            <span class="blog__post-read">Читать</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+       
+            <div class="blog__card">
+               
+                <div class="blog__article" id="article1">
+                    <a href="#" class="blog__close">Закрыть</a>
+                    <h2>Как мы проектировали дом на склоне: технические решения</h2>
+                    <div class="blog__article-date">15 октября 2024</div>
+                    <p>Дом расположен на сложном рельефе с перепадом высот до 12 метров. Мы использовали свайный фундамент с ростверком, что позволило минимизировать земляные работы и сохранить естественный ландшафт.</p>
+                    <p>Система дренажа спроектирована с учётом движения грунтовых вод — установлены глубинные дрены и пристенный дренаж. Террасная доска из лиственницы уложена на регулируемые опоры.</p>
+                    <p>Фасады выполнены из термообработанной древесины и анодированного алюминия. Панорамное остекление обращено на юг — это пассивный солнечный нагрев зимой и карнизы для защиты от перегрева летом.</p>
+                </div>
+
+       
+                <div class="blog__article" id="article2">
+                    <a href="#" class="blog__close">✕ Закрыть</a>
+                    <h2>Тренды коммерческой архитектуры 2025</h2>
+                    <div class="blog__article-date">2 сентября 2024</div>
+                    <p>Биофилия становится не просто трендом, а стандартом. Живые растения на фасадах и внутри зданий, естественная вентиляция, доступ к дневному свету — обязательные требования.</p>
+                    <p>Гибридные пространства стирают границы между офисом, коворкингом и общественным центром. В нашем проекте БЦ «Атлас» первый этаж полностью открыт для города.</p>
+                    <p>Рециклинг материалов — ещё один тренд. Переработанный бетон, восстановленная древесина, кирпич из разобранных зданий. Это снижает углеродный след и добавляет идентичность.</p>
+                </div>
+
+               
+                <div class="blog__article" id="article3">
+                    <a href="#" class="blog__close">✕ Закрыть</a>
+                    <h2>Почему мы работаем с местными материалами</h2>
+                    <div class="blog__article-date">10 июля 2024</div>
+                    <p>Карельский гранит — не просто красивый камень. Он добывается в 200 км от наших объектов, что сокращает логистические затраты и выбросы CO₂. Кроме того, он морозостойкий и вечный.</p>
+                    <p>Подмосковный известняк использован в проекте «Дом с атриумом». Это тёплый, дышащий материал, который хорошо сочетается с деревом и стеклом.</p>
+                    <p>Работа с местными поставщиками — это ещё и поддержка локальной экономики. Мы знаем каждого производителя и можем гарантировать качество.</p>
+                </div>
+
+             
+                <div class="blog__article" id="article4">
+                    <a href="#" class="blog__close">✕ Закрыть</a>
+                    <h2>Интервью с Артёмом Вороновым: 10 лет бюро</h2>
+                    <div class="blog__article-date">5 марта 2024</div>
+                    <p><strong>— Как изменилась архитектура в России за последние 10 лет?</strong></p>
+                    <p>Она стала человечнее. Ушли в прошлое "стекляшки" без души. Клиенты хотят тёплые, экологичные материалы и пространства, где приятно находиться.</p>
+                    <p><strong>— Самый сложный проект?</strong></p>
+                    <p>Дом на скале в Норвегии. Пришлось разрабатывать уникальные крепления и работать на высоте. Но результат того стоил.</p>
+                    <p><strong>— Планы на будущее?</strong></p>
+                    <p>Открыть лабораторию по исследованию природных материалов и расширяться в Европу.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+     <footer>
+        <section class="up">
+         <div class="main-nav">
+                <p><a href="index17.html">Главная</a></p>
+                <p><a href="../workpr17/about.html">О нас</a></p>
+                <p><a href="../workpr17/projects.html">Проекты</a></p>
+         </div>
+         <div class="nam">
+            <h1>LAMAN</h1>
+         </div>
+         <div class="main-nav">
+            <p><a href="../workpr17/services.html">Услуги</a></p>
+            <p><a href="../workpr17/portfolio.html">Портфолио</a></p>
+            <p><a href="../workpr17/contacts.html">Контакты</a></p>
+            <p><a href="../workpr17/blog.html">Блог</a></p>
+         </div>
+        </section>
+        <section>
+         <div class="name">
+          <p></p>
+         </div>
+        </section>
+    </footer>
+</body>
+</html>
