@@ -1,10 +1,10 @@
 @font-face{
     font-family: 'Playfair Display';
-    src: url("../../../Playfair\ Display/PlayfairDisplay.ttf");
+    src: url("Playfair\ Display/PlayfairDisplay.ttf");
 }
 @font-face{
     font-family: 'Inter';
-    src: url("../../../Inter/Inter-Regular.otf");
+    src: url("Inter/Inter-Regular.otf");
 }
 * {
     margin: 0;
@@ -79,7 +79,7 @@ html p{
     left: 0;
     width: 100%;
     height: 100%;
-    background-image: url("../workpr17/img17/head.jpg");
+    background-image: url("img17/head.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -144,7 +144,7 @@ html p{
     flex-direction: column;
     padding: 40px;
     height: 100%;
-    transition: transform 0.3s ease;
+    overflow: hidden;
 }
 
 .pr_card:hover .card_img img {
@@ -164,6 +164,9 @@ html p{
     width: 100%;
     height: 260px;
     overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
  .palka-left{
     position: absolute;
@@ -172,16 +175,14 @@ html p{
     width: 3px;
     height: 100%;           
     background-color: #00a896;
-    border-radius: 2px;
 }
 .palka-right {
     position: absolute;
     right: 150px;
-    top: 50;
+    top: 50px;
     width: 3px;
     height: 100%;           
     background-color: #00a896;
-    border-radius: 2px;
 }
 .all_about{
     position: relative;
@@ -208,9 +209,10 @@ html p{
 .timeline-item p{
     color: #75777a;
     text-align: center;
+    font-weight: lighter;
 }
 .cennosti{
-    background-image: url("../workpr17/img17/cen.jpg");
+    background-image: url("img17/cen.jpg");
     opacity: 0.7;
     background-size: cover; 
     background-position: center; 
@@ -227,17 +229,11 @@ html p{
     gap: 30px;
     justify-items: center;
     align-items: start;
-    max-width: 1400px;
+    max-width: 100%;
     margin: 0 auto;
     padding: 40px 20px;
 }
-.pr_card{
-    overflow: hidden;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    
-}
+
 .pr_card1{
     overflow: hidden;
     text-align: center;
@@ -253,19 +249,11 @@ html p{
     justify-content: center;
     align-items: center;
 }
-.card_img{
-    width: 100%;
-    height: 280px;
-    overflow: hidden;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
+
 .card_img1 img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.5s ease;
 }
 .sotrudniki p{
     font-size: 10px;
@@ -352,13 +340,6 @@ html p{
   padding: 50px 170px;
 }
 
-.project {
-    background: white;
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    transition: 0.3s;
-}
 .otd_card{
     display: flex;
     flex-direction: column;
@@ -367,14 +348,14 @@ html p{
 .otd{
     display: flex;
     flex-direction: column;
-     margin-bottom: 70px;
+    margin-bottom: 70px;
 }
 .text{
     display: flex;
     flex-direction: column;
 }
 .all_card{
-     display: grid;
+    display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
@@ -443,24 +424,6 @@ html p{
    
 }
 
-.services-header {
-    text-align: center;
-    margin-bottom: 60px;
-}
-
-.services-title {
-    font-family: 'Playfair Display', serif;
-    font-size: 48px;
-    color: #1a1a1a;
-    margin-bottom: 12px;
-}
-
-.services-subtitle {
-    font-family: 'Inter', sans-serif;
-    font-size: 18px;
-    color: #666;
-}
-
 .accordion {
     display: flex;
     flex-direction: column;
@@ -471,8 +434,6 @@ html p{
     background: white;
     overflow: hidden;
 }
-
-
 
 .accordion-header {
     display: flex;
@@ -526,10 +487,6 @@ html p{
     max-height: 200px;
     padding: 20px 28px;
     border-top-color: #00a896;
-}
-
-.accordion-item:target .accordion-header {
-    background: #fafafa;
 }
 
 .accordion-footer {
@@ -675,7 +632,7 @@ html p{
     display: flex;
     flex-direction:row;
     gap: 70px;
-    background-image:linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../workpr17/img17/head.jpg");
+    background-image:linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("img17/head.jpg");
     background-size: cover; 
     background-position: center; 
     background-repeat: no-repeat; 
@@ -690,7 +647,6 @@ html p{
     color: #ccc;
 }
 .ser_text_reg{
-    
     text-align: center;
 }
 .ser_text_reg h3{
@@ -703,14 +659,7 @@ html p{
     color: #818488;
     margin-top: 5px; 
 }
-.im_con img{
-    width: auto;
-    height: 400px;
-    opacity: 0.8;
-    background-size: cover; 
-    background-position: center; 
-    background-repeat: no-repeat; 
-}
+
 .form-control{
     background-color: transparent;
 }
@@ -733,7 +682,7 @@ html p{
 .blog {
    padding: 70px 170px; 
     margin-top: 50px;
-    background-image: url("../workpr17/img17/загруженное\ \(36\).jpg");
+    background-image: url("img17/загруженное\ \(36\).jpg");
     background-size: cover;
     background-repeat: no-repeat;
     border-radius: 70px;
@@ -771,7 +720,6 @@ html p{
     border-radius: 5px;
     margin-bottom: 20px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-    transition: all 0.2s ease;
 }
 
 .blog__post:hover {
@@ -810,7 +758,6 @@ html p{
     font-size: 14px;
     font-weight: 500;
     color: #00a896;
-    transition: all 0.3s ease;
 }
 
 .blog__post-link:hover .blog__post-read {
@@ -835,10 +782,6 @@ html p{
     display: block;
 }
 
-.blog__card:not(:has(:target)) .blog__article:first-child {
-    display: block;
-}
-
 
 .blog__close {
     display: inline-block;
@@ -847,7 +790,6 @@ html p{
     font-size: 14px;
     color: #999;
     text-decoration: none;
-    transition: all 0.3s ease;
 }
 
 .blog__close:hover {
@@ -869,7 +811,7 @@ html p{
     color: #999;
     margin-bottom: 24px;
     padding-bottom: 16px;
-    border-bottom: 1px solid #eee;
+    
 }
 
 .blog__article p {
